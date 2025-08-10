@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html itemtype="http://schema.org/WebPage" lang="en">
+  <head>
+    <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1.0"/>
+  </head>
+  <style>
+    /* ELEMENT SELECTORS */
+    * {
+      color: #000000;
+      font-weight: bold;
+      text-align: center;
+      align-self: center;
+      align-content: center;
+      justify-content: center;
+    }
+
+    html {
+      overscroll-behavior: none;
+      font-family: system-ui, -apple-system, sans-serif;
+      min-width: 100px;
+      min-height: 200px;
+    }
+
+    body {
+      margin: 0px;
+      padding: 0px;
+      height: 90%;
+      width: 100%;
+      
+    }
+
+    footer {
+      background-color: #4A4947;
+      height: 200px;
+      width: 100%;
+    }
+
+    footer * {
+      color: white;
+    }
+    
+    footer p {
+      margin-left: 50px;
+    }
+
+    /* ID SELECTORS */
+    #currier-article {
+      background-color: #FAF7F0;
+      display: flex; 
+      flex-direction: column;
+      width: 100%;
+      justify-content: center; 
+      align-items: center;
+      padding: 20px; 
+      height: 100vh;
+    }
+
+    #currier-content {
+      display: flex;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 20px;
+      background:#d1cec8;
+      border-radius: 15px;
+      width: 500px;
+    }
+
+    form * {
+      border-radius: 7.5px;
+    }
+
+    form > * {
+      width: 100%;
+    }
+
+    form textarea {
+      resize: none;
+      height: 250px;
+    }
+
+  </style>
+  <body>
+    <div id="currier-content">
+      <article id="currier-article">
+        <h2>Contact</h2>
+        <form id="contact-form" onsubmit="return sendEmail(event)">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+    
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+    
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+    
+          <button type="submit">Send Message</button>
+        </form>
+      </article>
+    </div>
+  </body>
+  <footer>
+    <p>© 2024 Cody Washington</p>
+  </footer>
+  <script>
+    function sendEmail(event) {
+      event.preventDefault(); 
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      const subject = "Contact Form Submission";
+      const body = `Name: ${name}\nEmail: ${email}\nMessage: ${message}`;
+      window.location.href = `mailto:washicod000@k12.prosper-isd.net?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      document.getElementById('contact-form').reset();
+    }
+  </script>
+</html>

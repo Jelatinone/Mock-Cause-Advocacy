@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html itemtype="http://schema.org/WebPage" lang="en">
+  <head>
+    <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1.0"/>
+  </head>
+  <style>
+    /* ELEMENT SELECTORS */
+    * {
+      color: #4A4947;
+      align-content: center;
+      justify-content: center;
+    }
+
+    html {
+      overscroll-behavior: none;
+      font-family: system-ui, -apple-system, sans-serif;
+      min-width: 100px;
+      min-height: 200px;
+    }
+
+    body {
+      margin: 0px;
+      padding: 0px;
+      height: 90%;
+      width: 100%;
+      
+    }
+
+    h1, h2 {
+      font-family: 'Georgia', serif; 
+    }
+
+    footer {
+      background-color: #4A4947;
+      height: 200px;
+      width: 100%;
+    }
+
+    footer * {
+      color: white;
+    }
+    
+    footer p {
+      margin-left: 50px;
+    }
+
+    section {
+      width: 85%;
+      height: 1/2vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0.5;
+      transition: all 0.5s ease;
+      transform: scale(0.8);
+    }
+
+    section.active {
+      opacity: 1;
+      transform: scale(1);
+      background-color: #e3e1dd;
+      border-radius: 30px;
+      padding: 30px;
+    }
+
+    section img {
+      max-width: 250px;
+      margin: 30px;
+      border: #2d2d2d 10px solid;
+      border-radius: 5px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 10);
+    }
+
+    /* ID SELECTORS */
+    #currier-aside {
+      background-color: #D8D2C2;
+      display: flex;
+      position: sticky;
+      height: 100vh;
+      top: 0px;
+      left: 0px;
+      flex: 1.75;
+      flex-direction: column;
+    }
+
+    aside img {
+      display: flex;
+      margin-left: 25px;
+    }
+
+    aside ul {
+      display: flex;
+      flex-direction: column;
+      margin-left: 25px;
+    }
+
+    #currier-aside ul {
+      justify-self: left;
+    }
+
+    #currier-article {
+      background-color: #FAF7F0;
+      display: flex; 
+      flex-direction: column;
+      flex: 8;
+      justify-content: center; 
+      align-items: center;
+      padding: 20px; 
+    }
+
+    #currier-content {
+      display: flex;
+    }
+
+    #currier-aside--logo {
+      height: auto; 
+      width: 85%;
+      max-width: 400px; 
+    }
+
+    .image-left {
+      flex-direction: row-reverse;
+    }
+
+    .image-right {
+      flex-direction: row;
+    }
+
+    ul li a {
+      font-family:Georgia, 'Times New Roman', Times, serif;
+      text-decoration: none;
+    }
+
+    ul a {
+      margin-top: 20px;
+      text-decoration: none;
+    }
+
+    a:visited {
+      color: #e60909;
+    }
+
+  </style>
+  <body>
+    <div id="currier-content">
+      <aside id="currier-aside">
+        <img id="currier-aside--logo" src="https://pouch.jumpshare.com/preview/YvUKUCRL9_WT0EIdIG-o1noJd7bwov22Ht2dNUa15zKrdEy30cQhLOaBkIoAhLQGoGm9Jsd3eV8T5FJJ1lrHvBuE9N2fP9XXKzZvzaFWwqA" alt="Logo"/>
+        <ul>
+          <li><a href="#currier-section-1">Introducing AI Art</a></li>
+          <li><a href="#currier-section-2">The Process</a></li>
+          <li><a href="#currier-section-3">The Expanding Palette</a></li>
+          <li><a href="#currier-section-4">Echoes of Ethics</a></li>
+          <li><a href="#currier-section-5">The Future Gallery</a></li>
+          <a href="contact.html">Contact</a>
+        </ul>
+      </aside>
+      <article id="currier-article">
+        <section id="currier-section-1" class="image-left">
+          <img src="https://i.ibb.co/84txyTs/DALL-E-2024-11-11-22-42-57-A-digital-recreation-of-the-Mona-Lisa-painting-viewed-directly-head-on-wi.webp" alt="AI Art Image"/>
+          <div>
+            <h2>Introducing AI Art: A New Canvas for Creation</h2>
+            <p>Step into the digital realm where art meets artificial intelligence. In this space, traditional forms blend with advanced algorithms, creating an entirely new genre of artistic expression. Much like an artist’s brush brings color to canvas, AI uses code and data to paint images, adding a novel dimension to what art can be. Here, you’ll find famous works subtly reimagined by AI, representing the ever-evolving relationship between machine and creator.</p>
+          </div>
+        </section>
+        <section id="currier-section-2" class="image-right">
+          <img src="https://i.ibb.co/GJD1dTp/DALL-E-2024-11-11-22-47-52-A-highly-abstract-surreal-artwork-evoking-feelings-of-existential-dread-a.webp" alt="The Process Image"/>
+          <div>
+            <h2>The Process: Behind the Machine’s Canvas</h2>
+            <p>Discover how AI draws inspiration from vast collections of human art, learning shapes, colors, and techniques to recreate and reinterpret the familiar. Models like GANs and Stable Diffusion “learn” from classic artworks, producing digital reinterpretations of historic pieces. This section unveils the technical journey from raw code to nuanced art, showing the layers of computation and creativity that bring these modified masterpieces to life.</p>
+          </div>
+        </section>
+        <section id="currier-section-3" class="image-left">
+          <img src="https://i.ibb.co/T2883YJ/DALL-E-2024-11-11-22-49-06-A-reinterpretation-of-Vincent-van-Gogh-s-Starry-Night-viewed-head-on-with.webp" alt="Expanding Palette Image"/>
+          <div>
+            <h2>The Expanding Palette: AI’s Artistic Freedom</h2>
+            <p>AI’s unique blend of tools and techniques gives artists unprecedented freedom to explore both traditional and novel forms. It offers an infinite palette, producing surreal versions of classical works or inventing entirely new styles. Wander through a gallery of works that push the boundaries of genre and aesthetics, each piece serving as a testament to the creative possibilities that AI unlocks. With AI as a collaborator, we’re entering an era where any vision, no matter how surreal, can be realized.</p>
+          </div>
+        </section>
+        <section id="currier-section-4" class="image-right">
+          <img src="https://simplified.com/siteimages/ai-image-gallery/girl-with-a-pearl-earring.png" alt="Ethics Image"/>
+          <div>
+            <h2>Echoes of Ethics: The Controversies Surrounding AI Art</h2>
+            <p>AI art’s digital brushstrokes raise important ethical questions about creativity, ownership, and authenticity. As you explore familiar works with AI-infused twists, consider the implications of machines producing art derived from human inspiration. This exhibit prompts reflection on the rights of original artists, the nuances of creative ownership, and the ongoing dialogue around AI’s place in the art world.</p>
+          </div>
+        </section>
+        <section id="currier-section-5" class="image-left">
+          <img src="https://newsroom.unsw.edu.au/sites/default/files/thumbnails/image/file-20220912-26-8603of_1.jpeg" alt="Future Gallery Image"/>
+          <div>
+            <h2>The Future Gallery: Where Will AI Art Take Us?</h2>
+            <p>The final room of this exhibition invites you to ponder the future of art in the age of AI. As technology advances, AI will create ever more sophisticated, unique works—perhaps blending seamlessly with human artistry. This display of forward-looking pieces presents AI’s evolving potential, offering a vision of future galleries where the human hand and machine code coexist in the same creative space.</p>
+          </div>
+        </section>
+      </article>
+    </div>
+  </body>
+  <footer>
+    <p>© 2024 Cody Washington</p>
+  </footer>
+  <script>
+      let sections = document.querySelectorAll("section");
+      let currentSection = 0;
+
+      function scrollToSection(index) {
+        if (index < 0) index = sections.length - 1; 
+        if (index >= sections.length) index = 0; 
+        sections.forEach((section, i) => {
+          section.classList.remove("active");
+          if (i === index) {
+            section.classList.add("active");
+          }
+        });
+      }
+
+      let isScrolling = false;
+      let initialY;
+      window.addEventListener("wheel", function(event) {
+        if (isScrolling) return; // Prevent spamming scroll events
+        isScrolling = true;
+        if (initialY) {
+          if(event.y > initialY) {
+            currentSection++;
+          } else {
+            currentSection--;
+          }
+          initialY = event.y;
+        } else {
+          if (event.deltaY > 0) {
+            currentSection++;
+          } else {
+            currentSection--;
+          }          
+        }
+        scrollToSection(currentSection);
+        event.preventDefault();
+        setTimeout(() => {
+          isScrolling = false;
+        }, 1000); // Delay to prevent spamming
+      });
+  </script>
+</html>
